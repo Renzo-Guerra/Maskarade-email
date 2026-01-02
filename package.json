@@ -1,0 +1,13 @@
+{
+  "name": "maskaradeemail",
+  "version": "1.0.0",
+  "description": "Software that maskarades email addresses by replacing characters with a special character except for the first and last characters of the username, plus the domain.",
+  "main": "app.mjs",
+  "scripts": {
+    "start": "node --env-file=.env app.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
